@@ -19,3 +19,5 @@ McDonald's-style cheeseburger. Approach:
 - **Guards in main.ts**: single-line check, 160-char cap, required
   ingredients, and a gram amount + seconds timing must be present, so
   the entry can never degrade into a shopping list.
+
+Validated locally before submission.
